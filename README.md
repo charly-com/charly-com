@@ -1,4 +1,4 @@
-<h1 align="center">Hi there 👋, I'm Charles Chijuka Uche</h1>
+<h1 align="center">Hi there 👋, I'm Charles Uche Chijuka</h1>
 <h3 align="center">🚀 Full-Stack Software Developer | MERN & Next.js Specialist</h3>
 
 <p align="center">
