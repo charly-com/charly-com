@@ -29,7 +29,7 @@ I enjoy **building scalable systems**, working on **innovative products**, and s
 
 | Project | Description | Live Demo |
 |--------|------------|------------|
-| **[BoldMind Hub](https://boldmind.ng)** | Central ecosystem for media, education, and AI solutions | Coming Soon 🚀 |
+| **[BoldMind Hub](https://boldmind.ng)** | Central ecosystem for media, education, and AI solutions | 🌐 Live |
 | **[AmeboGist](https://amebogist.ng)** | Naija Pidgin gist + tech culture blog | 🌐 Live |
 | **[EduCenter](https://educenter.com.ng)** | Digital-first learning platform + Paystack integration | 🌐 Live |
 | **[Premium Bank](https://premium-bank-inc.netlify.app)** | Fullstack MERN Banking app | 🌐 Live |
